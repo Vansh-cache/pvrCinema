@@ -116,6 +116,41 @@ export default function Gallery() {
         rating: 5.0,
         features: ["Personal Service", "Custom Programming", "Luxury Amenities"]
       }
+    ],
+    "Gaming Setup": [
+      {
+        image: "https://images.unsplash.com/photo-1612193109936-ccca9a0b1d47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+        title: "Pro Gamer Den",
+        category: "Gaming Setup",
+        description: "Immersive RGB-lit den tuned for competitive gaming.",
+        specs: "7.1 Gaming Audio • 4K 144Hz • Triple Monitor",
+        price: "₹6-12 Lakhs",
+        duration: "2-3 weeks",
+        rating: 4.8,
+        features: ["RGB Lighting", "Ergonomic Chair", "Cable Management"]
+      },
+      {
+        image: "https://images.unsplash.com/photo-1602589097438-28a5a9c1d389?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+        title: "Streamer Studio Pro",
+        category: "Gaming Setup",
+        description: "Acoustically treated dual-PC studio for streaming and content creation.",
+        specs: "Dual PC • 4K Camera • Broadcast Lighting",
+        price: "₹10-18 Lakhs",
+        duration: "3-4 weeks",
+        rating: 4.9,
+        features: ["Acoustic Panels", "Green Screen", "Capture Cards"]
+      },
+      {
+        image: "https://images.unsplash.com/photo-1605980776566-9c9fa17136b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+        title: "Compact Console Lounge",
+        category: "Gaming Setup",
+        description: "Cozy console lounge with 5.1 surround and 120Hz OLED.",
+        specs: "5.1 Audio • 120Hz OLED • Recliners",
+        price: "₹5-9 Lakhs",
+        duration: "1-2 weeks",
+        rating: 4.7,
+        features: ["Dolby Audio", "Wall Mount", "Ambient Glow"]
+      }
     ]
   }
 
@@ -130,7 +165,7 @@ export default function Gallery() {
     return galleryData[activeCategory] || []
   }
 
-  const categories = ["All", "Residential", "Corporate", "Hospitality"]
+  const categories = ["All", "Residential", "Corporate", "Hospitality", "Gaming Setup"]
 
   return (
     <section id="gallery" className="py-20 bg-gradient-to-br from-gray-50 to-white">

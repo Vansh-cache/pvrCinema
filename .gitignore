@@ -1,7 +1,6 @@
 # Node and Vite
 node_modules/
 dist/
-build/
 .cache/
 
 # Logs
