@@ -1,0 +1,27 @@
+# Node and Vite
+node_modules/
+dist/
+build/
+.cache/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env and editor
+.env*
+.vscode/
+.DS_Store
+
+# Coverage
+coverage/
+
+# Client intake generated files
+client-intake/ClientIntake.xlsx
+client-intake/ClientIntake.docx
+
+# Misc
+*.local
+*.tmp
